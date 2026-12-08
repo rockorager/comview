@@ -5017,7 +5017,7 @@ func uiStyleForDiffRow(kind diff.RowKind, theme vui.Theme) vaxis.Style {
 	case diff.RowHunk:
 		return vaxis.Style{Foreground: theme.Accent, Background: theme.Background}
 	case diff.RowAdd:
-		return vaxis.Style{Foreground: theme.Success, Background: theme.Surface}
+		return vaxis.Style{Foreground: theme.Success, Background: uiDiffLineBackground(theme, theme.Palette.Green)}
 	case diff.RowDelete:
 		return vaxis.Style{Foreground: uiDiffDimChangedForeground(theme, theme.Palette.Red), Background: uiDiffLineBackground(theme, theme.Palette.Red)}
 	case diff.RowMeta, diff.RowPreamble, diff.RowNoNewline:
